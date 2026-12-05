@@ -1,0 +1,33 @@
+{
+  "config": {
+    "years": 40,
+    "size": 20,
+    "budget": 2400,
+    "population": 68,
+    "start_year": 2025
+  },
+  "training_seeds": [
+    11,
+    23
+  ],
+  "variants": [
+    "legacy",
+    "masked"
+  ],
+  "validation_seeds": [
+    2001103,
+    2002309,
+    2003721
+  ],
+  "test_seeds": [
+    3001117,
+    3002339,
+    3003751
+  ],
+  "checkpoint_every": 30,
+  "episode_cap": 120,
+  "hours": null,
+  "threads": 1,
+  "torch": "2.11.0+cpu",
+  "original": "experiments/study"
+}

@@ -1,0 +1,10 @@
+{
+  "episodes": {
+    "commitment/11": 120,
+    "commitment/23": 120
+  },
+  "recordings": true,
+  "budget_exhausted": false,
+  "training_phase_seconds": 322.074209800001,
+  "total_seconds": 459.2478349000012
+}

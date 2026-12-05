@@ -1,0 +1,10 @@
+{
+  "episodes": {
+    "legacy/11": 120,
+    "legacy/23": 120,
+    "masked/11": 120,
+    "masked/23": 120
+  },
+  "recordings": true,
+  "budget_exhausted": false
+}

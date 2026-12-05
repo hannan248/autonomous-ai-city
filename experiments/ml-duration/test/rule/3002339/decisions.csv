@@ -1,0 +1,801 @@
+quarter,role,reward,action,outcome
+1,housing,0.0741188639447059,wait,wait
+1,healthcare,-0.008547802721960755,hospital,started
+1,infrastructure,0.05311886394470591,wait,wait
+1,economy,0.021818325917710477,wait,wait
+1,public_services,0.5252021972780392,park,started
+2,healthcare,-0.007960956514754258,wait,wait
+2,infrastructure,-0.007960956514754258,wait,wait
+2,economy,-0.08155698129066456,factory,started
+2,public_services,-0.007960956514754258,wait,wait
+2,housing,0.02003904348524574,wait,wait
+3,infrastructure,0.006989232909760901,wait,wait
+3,economy,0.014005169159323639,wait,wait
+3,public_services,0.006989232909760901,wait,wait
+3,housing,0.0209892329097609,wait,wait
+3,healthcare,0.006989232909760901,wait,wait
+4,economy,0.3048376423689127,wait,wait
+4,public_services,0.4165647197744076,wait,wait
+4,housing,0.3896762984442983,wait,wait
+4,healthcare,1.7476762984442982,wait,wait
+4,infrastructure,0.3476762984442983,wait,wait
+5,public_services,0.003957130416198851,wait,wait
+5,housing,0.01295713041619885,house,started
+5,healthcare,0.003957130416198851,wait,wait
+5,infrastructure,0.003957130416198851,wait,wait
+5,economy,-0.004145495637391104,wait,wait
+6,housing,0.04623944645228682,wait,wait
+6,healthcare,0.011239446452286828,wait,wait
+6,infrastructure,0.011239446452286828,wait,wait
+6,economy,0.018972756400462455,wait,wait
+6,public_services,0.011239446452286828,wait,wait
+7,healthcare,-0.019443444424425495,wait,wait
+7,infrastructure,-0.019443444424425495,wait,wait
+7,economy,-0.03575314191747088,wait,wait
+7,public_services,-0.1111101110910922,school,started
+7,housing,0.015556555575574501,wait,wait
+8,infrastructure,-0.004531929271753654,wait,wait
+8,economy,0.0050939083627683296,wait,wait
+8,public_services,-0.05735903207549196,wait,wait
+8,housing,0.04446807072824635,wait,wait
+8,healthcare,-0.004531929271753654,wait,wait
+9,economy,0.05894744965064492,wait,wait
+9,public_services,0.14499060748479722,wait,wait
+9,housing,0.09866350468105888,wait,wait
+9,healthcare,0.04966350468105887,wait,wait
+9,infrastructure,0.04966350468105887,wait,wait
+10,public_services,-0.02575067660638395,wait,wait
+10,housing,0.019224733229681566,house,started
+10,healthcare,0.003224733229681576,wait,wait
+10,infrastructure,0.003224733229681576,wait,wait
+10,economy,-0.0013072461681256525,wait,wait
+11,housing,0.06863611737905101,wait,wait
+11,healthcare,0.012636117379051015,wait,wait
+11,infrastructure,0.012636117379051015,wait,wait
+11,economy,0.023352055760847666,wait,wait
+11,public_services,-0.016657703554114233,wait,wait
+12,healthcare,-0.1715721204369089,hospital,started
+12,infrastructure,-0.028746033480387113,wait,wait
+12,economy,-0.052978849093939684,wait,wait
+12,public_services,-0.05899129546477953,wait,wait
+12,housing,0.02725396651961288,wait,wait
+13,infrastructure,-0.03456880579936872,wait,wait
+13,economy,-0.12264081377584136,factory,started
+13,public_services,-0.06465975522261633,wait,wait
+13,housing,-0.011568805799368719,house,started
+13,healthcare,-0.11531414741427552,wait,wait
+14,economy,0.052386377482951316,wait,wait
+14,public_services,0.09511731661406628,park,started
+14,housing,0.07435452869109559,wait,wait
+14,healthcare,-0.04554716101704566,wait,wait
+14,infrastructure,0.018354528691095596,wait,wait
+15,public_services,0.07219255995892054,wait,wait
+15,housing,0.1458801324570676,wait,wait
+15,healthcare,0.2946865840699707,wait,wait
+15,infrastructure,0.06888013245706759,wait,wait
+15,economy,0.01651785942851912,wait,wait
+16,housing,0.050867308331147755,house,started
+16,healthcare,0.013867308331147755,wait,wait
+16,infrastructure,0.013867308331147755,wait,wait
+16,economy,0.01510864099313365,wait,wait
+16,public_services,0.013867308331147755,wait,wait
+17,healthcare,0.017946804560068943,wait,wait
+17,infrastructure,-0.007585110333548049,wait,wait
+17,economy,0.03669930574387381,wait,wait
+17,public_services,0.01539361307070727,wait,wait
+17,housing,0.09494680456006895,wait,wait
+18,infrastructure,-0.18384995949856803,power,started
+18,economy,-0.054810300845702396,wait,wait
+18,public_services,-0.08653555057451515,wait,wait
+18,housing,0.037509247885871885,wait,wait
+18,healthcare,-0.039490752114128114,wait,wait
+19,economy,-0.1401880607653988,wait,wait
+19,public_services,-0.16882954798451966,school,started
+19,housing,-0.04275369423410894,house,started
+19,healthcare,-0.07275369423410893,wait,wait
+19,infrastructure,-0.20854040289704087,water,started
+20,public_services,-0.03645727231784527,wait,wait
+20,housing,0.08920672181983312,wait,wait
+20,healthcare,-0.0017932781801668796,wait,wait
+20,infrastructure,0.07364806627433548,road,started
+20,economy,0.02255991058621205,wait,wait
+21,housing,0.12354842632641033,house,started
+21,healthcare,0.06554842632641034,wait,wait
+21,infrastructure,0.1520349128128968,wait,wait
+21,economy,0.07435766247681262,wait,wait
+21,public_services,0.18388061444673404,wait,wait
+22,healthcare,0.02610277391954945,wait,wait
+22,infrastructure,0.02610277391954945,wait,wait
+22,economy,0.05531823106731057,wait,wait
+22,public_services,-0.0033092390455393486,wait,wait
+22,housing,0.13110277391954944,wait,wait
+23,infrastructure,0.006568102174978563,wait,wait
+23,economy,0.017677612153281185,wait,wait
+23,public_services,-0.023128467352156304,wait,wait
+23,housing,0.07856810217497856,house,started
+23,healthcare,-0.030136017675208637,wait,wait
+24,economy,-0.12478878071810082,shop,started
+24,public_services,-0.0728043503011981,wait,wait
+24,housing,0.07097852332786611,wait,wait
+24,healthcare,-0.17976494221652856,hospital,started
+24,infrastructure,-0.06858331412796426,wait,wait
+25,public_services,-0.14013355037443542,school,started
+25,housing,0.043423078457888405,house,started
+25,healthcare,-0.0974046984663703,wait,wait
+25,infrastructure,-0.031431750752947865,road,started
+25,economy,-0.04894390098092513,wait,wait
+26,housing,0.12158163067353364,wait,wait
+26,healthcare,-0.06291093949707714,wait,wait
+26,infrastructure,0.0025816306735336526,wait,wait
+26,economy,-0.014806425195983453,shop,started
+26,public_services,0.04202055660390202,park,started
+27,healthcare,0.34257711606295904,wait,wait
+27,infrastructure,0.09447585024017435,wait,wait
+27,economy,0.0235870083856895,factory,started
+27,public_services,0.19115306543004773,wait,wait
+27,housing,0.19447585024017433,house,started
+28,infrastructure,0.002696986135773827,wait,wait
+28,economy,-0.06544576950260973,factory,started
+28,public_services,-0.01427780378019257,wait,wait
+28,housing,0.1096969861357738,house,started
+28,healthcare,0.002696986135773827,wait,wait
+29,economy,-0.07041864438044451,shop,started
+29,public_services,-0.02720725897917361,wait,wait
+29,housing,0.15783092589606806,wait,wait
+29,healthcare,0.010830925896068067,wait,wait
+29,infrastructure,-0.017740502675360537,wait,wait
+30,public_services,-0.22643965971085714,school,started
+30,housing,0.02268000214310207,house,started
+30,healthcare,-0.12631999785689796,wait,wait
+30,infrastructure,-0.2410819026188027,power,started
+30,economy,-0.21024638875265034,wait,wait
+31,housing,0.038622053657458695,house,started
+31,healthcare,-0.18804461300920788,hospital,started
+31,infrastructure,-0.27137794634254125,water,unaffordable
+31,economy,-0.08370332807809602,wait,wait
+31,public_services,-0.13205354158063648,wait,wait
+32,healthcare,-0.0021326571733364247,wait,wait
+32,infrastructure,0.1479936625853364,road,started
+32,economy,0.1118772314588084,wait,wait
+32,public_services,0.13099570955797152,wait,wait
+32,housing,0.1765732251796048,house,started
+33,infrastructure,-0.11159500400156436,water,started
+33,economy,-0.004902181571520749,wait,wait
+33,public_services,0.05620354006905209,park,started
+33,housing,0.11857257217383813,house,started
+33,healthcare,-0.07304772573073133,wait,wait
+34,economy,0.16799021275107523,wait,wait
+34,public_services,0.05210899701764807,wait,wait
+34,housing,0.2781160279677859,wait,wait
+34,healthcare,0.32444220822529657,wait,wait
+34,infrastructure,0.060444467550464974,road,started
+35,public_services,-0.07237183269021955,school,started
+35,housing,0.18874777331353285,house,started
+35,healthcare,0.032747773313532846,wait,wait
+35,infrastructure,0.1693331391671914,wait,wait
+35,economy,0.04791338249954554,wait,wait
+36,housing,0.13985850771769648,house,started
+36,healthcare,-0.1587608001147261,hospital,started
+36,infrastructure,-0.032977557856073994,wait,wait
+36,economy,-0.019821655453574682,wait,wait
+36,public_services,-0.09269890436020735,wait,wait
+37,healthcare,-0.061131329564848784,wait,wait
+37,infrastructure,-0.09998883779932141,power,started
+37,economy,-0.05139469453884792,shop,started
+37,public_services,0.07840744559866078,wait,wait
+37,housing,0.17757578747319483,house,started
+38,infrastructure,-0.1922639263780332,water,started
+38,economy,-0.06534069320466857,wait,wait
+38,public_services,-0.17395843142302914,school,started
+38,housing,0.10877397926690804,house,started
+38,healthcare,-0.11419784147666076,wait,wait
+39,economy,0.0653358248681913,shop,started
+39,public_services,0.08155908894434308,park,started
+39,housing,0.2828769477801649,house,started
+39,healthcare,0.27350852672753334,wait,wait
+39,infrastructure,0.10057796663164137,road,started
+40,public_services,0.08260615497205502,wait,wait
+40,housing,0.25256639704414835,house,started
+40,healthcare,-0.10078941918263554,hospital,started
+40,infrastructure,0.07813730801723326,road,started
+40,economy,-0.03328432404185401,shop,started
+41,housing,0.22716854650393378,house,started
+41,healthcare,-0.06925341504705998,wait,wait
+41,infrastructure,0.001168546503933854,wait,wait
+41,economy,0.04010475068822188,wait,wait
+41,public_services,-0.11798478112721637,school,started
+42,healthcare,-0.09794860436114677,wait,wait
+42,infrastructure,-0.12209081490283154,power,started
+42,economy,-0.0848310993707367,shop,started
+42,public_services,-0.05827308257760029,park,started
+42,housing,0.2171452779574399,house,started
+43,infrastructure,-0.09245637504576693,water,started
+43,economy,0.016264443642361112,shop,started
+43,public_services,0.04498755055338219,school,started
+43,housing,0.28164086542729494,house,started
+43,healthcare,0.21784585885699273,wait,wait
+44,economy,-0.041701163478639586,shop,started
+44,public_services,-0.054539381850516586,wait,wait
+44,housing,0.1741924176000328,house,started
+44,healthcare,-0.1239742490666338,hospital,started
+44,infrastructure,0.011987289394904635,road,started
+45,public_services,0.10971821007529317,wait,wait
+45,housing,0.240351489989823,house,started
+45,healthcare,0.007740378878711936,wait,wait
+45,infrastructure,0.0937232848616179,road,started
+45,economy,0.054566870968541736,shop,started
+46,housing,0.1823311546460271,house,started
+46,healthcare,-0.04680773424286175,wait,wait
+46,infrastructure,-0.0016688453539728699,wait,wait
+46,economy,-0.024141823700679813,shop,started
+46,public_services,-0.09769811122698879,school,started
+47,healthcare,0.1459044615551795,hospital,started
+47,infrastructure,0.03537285235977722,wait,wait
+47,economy,0.09508289003491538,wait,wait
+47,public_services,0.05089436781183792,park,started
+47,housing,0.2374763006356392,house,started
+48,infrastructure,-0.07505586030491139,power,started
+48,economy,-0.01549060316789759,shop,started
+48,public_services,0.0529407273387668,wait,wait
+48,housing,0.19917402475255983,house,started
+48,healthcare,-0.030587469500313807,wait,wait
+49,economy,-0.07054870811310195,shop,started
+49,public_services,-0.12854704962573435,school,started
+49,housing,0.15335197591190022,house,started
+49,healthcare,-0.0734571638730459,wait,wait
+49,infrastructure,-0.14209963699132563,water,started
+50,public_services,0.012467616711249407,wait,wait
+50,housing,0.22419521877778156,house,started
+50,healthcare,0.1559210252293945,wait,wait
+50,infrastructure,0.052948915014340785,road,started
+50,economy,0.019554552799431593,shop,started
+51,housing,0.23270121537117097,house,started
+51,healthcare,-0.034177572507616855,hospital,started
+51,infrastructure,0.08156579870450434,road,started
+51,economy,0.08366617752641552,wait,wait
+51,public_services,0.1193252109927051,park,started
+52,healthcare,-0.047992692730727766,wait,wait
+52,infrastructure,-0.011851872766378425,wait,wait
+52,economy,-0.039293553176121515,shop,started
+52,public_services,-0.09690005681272426,school,started
+52,housing,0.1765598919395039,house,started
+53,infrastructure,-0.08460045740651331,power,started
+53,economy,0.004698039870741487,wait,wait
+53,public_services,-0.048526840459734606,wait,wait
+53,housing,0.17474968264950907,house,started
+53,healthcare,-0.04748561146813796,wait,wait
+54,economy,0.007463348841626291,shop,started
+54,public_services,0.08247272369167097,wait,wait
+54,housing,0.2274300649615121,house,started
+54,healthcare,0.14343006496151206,wait,wait
+54,infrastructure,-0.04014136360991642,water,started
+55,public_services,-0.09343162797808086,school,started
+55,housing,0.17219468583573308,house,started
+55,healthcare,-0.09002603488498764,hospital,started
+55,infrastructure,-0.02161387272282551,road,started
+55,economy,-0.05403722102486082,shop,started
+56,housing,0.18904637760139306,house,started
+56,healthcare,-0.03136009466034224,wait,wait
+56,infrastructure,0.004021602826618342,road,started
+56,economy,-0.005984647764960063,shop,started
+56,public_services,-0.008044166320971682,park,started
+57,healthcare,-0.017203545017391825,wait,wait
+57,infrastructure,0.017335928666818747,wait,wait
+57,economy,-0.025578683281606875,factory,started
+57,public_services,0.048735114732945665,wait,wait
+57,housing,0.2013359286668187,house,started
+58,infrastructure,0.009159149992052919,wait,wait
+58,economy,-0.02795501949630849,factory,started
+58,public_services,-0.058381414911793265,school,started
+58,housing,0.20253414999205288,house,started
+58,healthcare,0.1060341499920529,wait,wait
+59,economy,-0.13586953276825953,factory,started
+59,public_services,-0.060174228981288026,wait,wait
+59,housing,0.16406428244968188,house,started
+59,healthcare,-0.09440726226576526,hospital,started
+59,infrastructure,-0.09267453868852948,power,started
+60,public_services,0.037932752317308506,park,started
+60,housing,0.1892674886362421,house,started
+60,healthcare,-0.027760966648310688,wait,wait
+60,infrastructure,-0.07595202355887976,water,started
+60,economy,-0.07284625893620497,shop,started
+61,housing,0.16380287224070997,house,started
+61,healthcare,-0.051689375821305505,wait,wait
+61,infrastructure,-0.03200914326316602,road,started
+61,economy,-0.06616300623283196,wait,wait
+61,public_services,-0.10537392034480575,school,started
+62,healthcare,0.09936886824234549,wait,wait
+62,infrastructure,0.0230219690175393,road,started
+62,economy,0.029010367136861448,wait,wait
+62,public_services,0.0010606956736351307,wait,wait
+62,housing,0.20604328684699666,house,started
+63,infrastructure,0.01724666598845879,wait,wait
+63,economy,0.021730198495625408,wait,wait
+63,public_services,0.04579385664502447,wait,wait
+63,housing,0.20124666598845875,house,started
+63,healthcare,-0.05414222290043007,hospital,started
+64,economy,-0.009596088617805011,wait,wait
+64,public_services,-0.09196800422743455,school,started
+64,housing,0.17117526268077796,house,started
+64,healthcare,-0.043048167270912936,wait,wait
+64,infrastructure,-0.0842015489134249,power,started
+65,public_services,-0.024643561378476384,park,started
+65,housing,0.18018116107109278,house,started
+65,healthcare,-0.0327561654783983,wait,wait
+65,infrastructure,-0.07130727556165463,water,started
+65,economy,0.01733468990500455,wait,wait
+66,housing,0.21573038259036145,house,started
+66,healthcare,0.10061336131376569,wait,wait
+66,infrastructure,0.01825188081731182,road,started
+66,economy,0.035990246640055464,wait,wait
+66,public_services,0.06405882618521971,wait,wait
+67,healthcare,-0.07733374264519605,hospital,started
+67,infrastructure,-0.030347135502339005,road,started
+67,economy,-0.051927788542239034,shop,started
+67,public_services,-0.08286819470727101,school,started
+67,housing,0.17547578116432766,house,started
+68,infrastructure,-0.008368255332056406,wait,wait
+68,economy,-0.004703969474647306,wait,wait
+68,public_services,-0.03448847216879113,wait,wait
+68,housing,0.17563174466794357,house,started
+68,healthcare,-0.03622539818919936,wait,wait
+69,economy,-0.007944973087417179,shop,started
+69,public_services,0.045081230305502394,park,started
+69,housing,0.2001910760703783,house,started
+69,healthcare,-0.010573629811974513,wait,wait
+69,infrastructure,0.011779311364495993,wait,wait
+70,public_services,-0.062167693242213586,school,started
+70,housing,0.19322335596593126,house,started
+70,healthcare,0.07098806184828417,wait,wait
+70,infrastructure,-0.06056359727690433,power,started
+70,economy,-0.034308961802976004,shop,started
+71,housing,0.17704446735928342,house,started
+71,healthcare,-0.07357502949606246,hospital,started
+71,infrastructure,-0.0729769404781621,water,started
+71,economy,-0.05068449464819056,shop,started
+71,public_services,-0.03179055169006343,wait,wait
+72,healthcare,-0.020762327417934642,wait,wait
+72,infrastructure,-0.010957994783413347,road,started
+72,economy,-0.038111970634303785,shop,started
+72,public_services,-0.019908138913392298,school,started
+72,housing,0.18907187943042308,house,started
+73,infrastructure,-0.021031957060079518,road,started
+73,economy,0.01814933211684702,wait,wait
+73,public_services,-0.02336023285997833,park,started
+73,housing,0.18088470960658717,house,started
+73,healthcare,-0.028010071538194035,wait,wait
+74,economy,-0.017651027455568992,shop,started
+74,public_services,0.044943481823131376,wait,wait
+74,housing,0.20947285479391053,house,started
+74,healthcare,0.08115467297572879,wait,wait
+74,infrastructure,0.025472854793910572,wait,wait
+75,public_services,-0.06992424795036747,school,started
+75,housing,0.1804418136881036,house,started
+75,healthcare,-0.06829502841715944,hospital,started
+75,infrastructure,-0.011452923154001638,wait,wait
+75,economy,-0.002294669530319738,wait,wait
+76,housing,0.17260092407196123,house,started
+76,healthcare,-0.03548407290323537,wait,wait
+76,infrastructure,-0.07994112069512882,power,started
+76,economy,-0.05511708191337215,shop,started
+76,public_services,-0.03534913831460863,wait,wait
+77,healthcare,-0.020490929026359694,wait,wait
+77,infrastructure,-0.0620850260456466,water,started
+77,economy,-0.04098726364461654,shop,started
+77,public_services,0.017007016254177994,wait,wait
+77,housing,0.18677762737340656,house,started
+78,infrastructure,-0.002564485900213763,road,started
+78,economy,-0.008248517915909637,shop,started
+78,public_services,0.003752571575640913,park,started
+78,housing,0.19951107907153762,house,started
+78,healthcare,0.06593480788509698,wait,wait
+79,economy,-0.0031487502807708186,wait,wait
+79,public_services,-0.07249825701878936,school,started
+79,housing,0.17991405513968067,house,started
+79,healthcare,-0.06718703775649415,hospital,started
+79,infrastructure,-0.018877611526985992,road,started
+80,public_services,-0.029919275869469512,wait,wait
+80,housing,0.17547267944517875,house,started
+80,healthcare,-0.031084829809183943,wait,wait
+80,infrastructure,-0.009736997974176088,wait,wait
+80,economy,-0.052297506902618474,shop,started
+81,housing,0.18804804991322008,house,started
+81,healthcare,-0.017793347936242317,wait,wait
+81,infrastructure,-0.06378989171504411,power,started
+81,economy,-0.04019123658899859,shop,started
+81,public_services,-0.026610232216836185,school,started
+82,healthcare,0.058945956537402575,wait,wait
+82,infrastructure,-0.051094966081645,water,started
+82,economy,-0.010166341467744026,shop,started
+82,public_services,-0.006747922986030497,park,started
+82,housing,0.19711262320406922,house,started
+83,infrastructure,-0.004240003120550992,road,started
+83,economy,0.010027813789223218,wait,wait
+83,public_services,0.026296292452365713,wait,wait
+83,housing,0.193139403930731,house,started
+83,healthcare,-0.052527262735935616,hospital,started
+84,economy,-0.055113037457146,shop,started
+84,public_services,-0.07612367784546811,school,started
+84,housing,0.1730906651032498,house,started
+84,healthcare,-0.03212145610887136,wait,wait
+84,infrastructure,-0.03844138617880146,road,started
+85,public_services,-0.027606849903961967,wait,wait
+85,housing,0.17620619425026687,house,started
+85,healthcare,-0.02837272931373127,wait,wait
+85,infrastructure,-0.007793805749733096,wait,wait
+85,economy,-0.006804996507434246,wait,wait
+86,housing,0.2027407014191528,house,started
+86,healthcare,0.06053174619527219,wait,wait
+86,infrastructure,0.014328936713270492,wait,wait
+86,economy,-0.02543893373772568,shop,started
+86,public_services,0.0359717909165189,wait,wait
+87,healthcare,-0.058657556747712954,hospital,started
+87,infrastructure,-0.06395593696936684,power,started
+87,economy,-0.01970028458417104,shop,started
+87,public_services,-0.01639562026000671,park,started
+87,housing,0.18700910991895367,house,started
+88,infrastructure,-0.07306484947173233,water,started
+88,economy,-0.05413939512141211,shop,started
+88,public_services,-0.07871767038270552,school,started
+88,housing,0.17432024369596952,house,started
+88,healthcare,-0.0284297563040304,wait,wait
+89,economy,-0.05258688611308509,shop,started
+89,public_services,-0.025277820014298194,wait,wait
+89,housing,0.1757229345128646,house,started
+89,healthcare,-0.027731290839248166,wait,wait
+89,infrastructure,-0.023075019880160162,road,started
+90,public_services,-0.012014153296302177,school,started
+90,housing,0.2005108858273285,house,started
+90,healthcare,0.05471511117944128,wait,wait
+90,infrastructure,-0.008095921684408577,road,started
+90,economy,0.017138117616124538,wait,wait
+91,housing,0.18812060992293558,house,started
+91,healthcare,-0.057546056743731054,hospital,started
+91,infrastructure,0.004120609922935614,wait,wait
+91,economy,-0.017553889660994672,shop,started
+91,public_services,-0.018127630688978345,park,started
+92,healthcare,-0.013592993395136376,wait,wait
+92,infrastructure,-0.06246686726901024,power,started
+92,economy,0.00351635489008344,wait,wait
+92,public_services,0.016030207502679264,wait,wait
+92,housing,0.18696106065891768,house,started
+93,infrastructure,-0.07144688342135255,water,started
+93,economy,-0.053121630283163815,shop,started
+93,public_services,-0.07390000842135247,school,started
+93,housing,0.17545852198405285,house,started
+93,healthcare,-0.02698742396189309,wait,wait
+94,economy,-0.03928395100331266,shop,started
+94,public_services,-0.007960358530600026,wait,wait
+94,housing,0.1891943837939614,house,started
+94,healthcare,0.04019438379396145,wait,wait
+94,infrastructure,-0.010715703925336828,road,started
+95,public_services,0.01916873585132533,wait,wait
+95,housing,0.18846962123239164,house,started
+95,healthcare,-0.05719704543427499,hospital,started
+95,infrastructure,-0.025453624381643402,road,started
+95,economy,0.004921638489416447,wait,wait
+96,housing,0.18532564692561945,house,started
+96,healthcare,-0.013257686407713784,wait,wait
+96,infrastructure,0.0013256469256194949,wait,wait
+96,economy,-0.01932354502986016,shop,started
+96,public_services,-0.020109994845515178,park,started
+97,healthcare,-0.025074146893493788,wait,wait
+97,infrastructure,-0.009435961239485292,wait,wait
+97,economy,-0.05964631326493754,factory,started
+97,public_services,-0.07378205422877454,school,started
+97,housing,0.17646277293772988,house,started
+98,infrastructure,-0.06254159434734866,power,started
+98,economy,-0.04887571361985658,factory,started
+98,public_services,-0.011308982928572263,wait,wait
+98,housing,0.18726800480876946,house,started
+98,healthcare,0.03538825797332645,wait,wait
+99,economy,-0.12187065211760076,factory,started
+99,public_services,-0.04560914179607865,school,started
+99,housing,0.18057206450775706,house,started
+99,healthcare,-0.06509460215890957,hospital,started
+99,infrastructure,-0.06571960215890957,water,started
+100,public_services,-0.03962372851949261,park,started
+100,housing,0.17453213456691294,house,started
+100,healthcare,-0.022272743481867543,wait,wait
+100,infrastructure,-0.026419084945282178,road,started
+100,economy,-0.09293334224276058,shop,started
+101,housing,0.17654792264042418,house,started
+101,healthcare,-0.024165271599951965,wait,wait
+101,infrastructure,-0.03466752451404731,road,started
+101,economy,-0.06042553026162056,wait,wait
+101,public_services,-0.000654023865591484,wait,wait
+102,healthcare,0.0345769454533277,wait,wait
+102,infrastructure,0.005058873164171019,wait,wait
+102,economy,0.005413246688225426,wait,wait
+102,public_services,-0.0563264224827021,school,started
+102,housing,0.189058873164171,house,started
+103,infrastructure,-0.008160215306161778,wait,wait
+103,economy,-0.0034278941508398835,wait,wait
+103,public_services,-0.018914876545657655,wait,wait
+103,housing,0.18025154939972052,house,started
+103,healthcare,-0.06541511726694611,hospital,started
+104,economy,0.003684683483561946,wait,wait
+104,public_services,0.016114925172059674,wait,wait
+104,housing,0.18737413772335926,house,started
+104,healthcare,-0.007817722741756938,wait,wait
+104,infrastructure,-0.06188464020641732,power,started
+105,public_services,-0.07208100507281034,school,started
+105,housing,0.17608029454627533,house,started
+105,healthcare,-0.023883017402401487,wait,wait
+105,infrastructure,-0.0696859444272611,water,started
+105,economy,-0.007647898477939674,wait,wait
+106,housing,0.19311408969546945,house,started
+106,healthcare,0.03626926210926253,wait,wait
+106,infrastructure,-0.00873890142260789,road,started
+106,economy,-0.01790452917388785,shop,started
+106,public_services,-0.012318458810812321,park,started
+107,healthcare,-0.056253173875119654,hospital,started
+107,infrastructure,-0.019463401147846903,road,started
+107,economy,-0.03934766925934592,shop,started
+107,public_services,0.019745679653140336,wait,wait
+107,housing,0.18941349279154698,house,started
+108,infrastructure,-0.004696344526622554,wait,wait
+108,economy,-0.0044258924232206676,wait,wait
+108,public_services,-0.0677694562619533,school,started
+108,housing,0.17930365547337743,house,started
+108,healthcare,-0.01441856674884474,wait,wait
+109,economy,-0.02862262946037573,shop,started
+109,public_services,-0.02816947752372536,park,started
+109,housing,0.1816428531583902,house,started
+109,healthcare,-0.017634924619387624,wait,wait
+109,infrastructure,-0.06728388676834965,power,started
+110,public_services,0.026234192614727394,wait,wait
+110,housing,0.1959946702485066,house,started
+110,healthcare,0.03699467024850669,wait,wait
+110,infrastructure,-0.049455401418956366,water,started
+110,economy,-0.032781148694700016,shop,started
+111,housing,0.18105897508852917,house,started
+111,healthcare,-0.06460769157813746,hospital,started
+111,infrastructure,-0.021523890736622774,road,started
+111,economy,-0.002739941117608691,wait,wait
+111,public_services,-0.06423286324129773,school,started
+112,healthcare,-0.01604689248959168,wait,wait
+112,infrastructure,-0.03687622216243536,road,started
+112,economy,-0.05244032193033339,shop,started
+112,public_services,-0.021305039223748698,wait,wait
+112,housing,0.1763307670848764,house,started
+113,infrastructure,0.0038019524851009125,wait,wait
+113,economy,-0.04097470531857675,shop,started
+113,public_services,0.016551899993499607,wait,wait
+113,housing,0.18780195248510087,house,started
+113,healthcare,-0.010846703729904681,wait,wait
+114,economy,-0.04218003920358063,shop,started
+114,public_services,-0.058575812550017634,school,started
+114,housing,0.18662475968134193,house,started
+114,healthcare,0.025651075470815684,wait,wait
+114,infrastructure,0.0002810096813419707,wait,wait
+115,public_services,-0.023574532806937363,park,started
+115,housing,0.18559239129742514,house,started
+115,healthcare,-0.0600742753692415,hospital,started
+115,infrastructure,-0.06290234667508339,power,started
+115,economy,0.02112056857001927,wait,wait
+116,housing,0.18781178323104616,house,started
+116,healthcare,-0.003331073911810866,wait,wait
+116,infrastructure,-0.057223878456309205,water,started
+116,economy,-0.04102611890934138,shop,started
+116,public_services,-0.03328651871859957,school,started
+117,healthcare,-0.02040444082323556,wait,wait
+117,infrastructure,-0.02562011800319841,road,started
+117,economy,-0.05114608474565163,shop,started
+117,public_services,-0.01867412748577931,wait,wait
+117,housing,0.17766482324602853,house,started
+118,infrastructure,-0.014538041311425706,road,started
+118,economy,0.03291262163430582,wait,wait
+118,public_services,0.006531683093679096,park,started
+118,housing,0.19646953444614998,house,started
+118,healthcare,0.03368165565827121,wait,wait
+119,economy,-0.044319356929994606,shop,started
+119,public_services,-0.053285403680734034,school,started
+119,housing,0.1845400655849424,house,started
+119,healthcare,-0.06112660108172423,hospital,started
+119,infrastructure,0.0005400655849424396,wait,wait
+120,public_services,-0.018093586356212943,wait,wait
+120,housing,0.17904923481928703,house,started
+120,healthcare,-0.010955667141497228,wait,wait
+120,infrastructure,-0.06769586321992861,power,started
+120,economy,-0.0497980014509573,shop,started
+121,housing,0.18316236453314721,house,started
+121,healthcare,-0.014371568457524807,wait,wait
+121,infrastructure,-0.06162004551825197,water,started
+121,economy,-0.04568811751054254,shop,started
+121,public_services,0.0027401563901813418,wait,wait
+122,healthcare,0.024224728030759923,wait,wait
+122,infrastructure,-0.015536598830081537,road,started
+122,economy,0.0048402941703282526,wait,wait
+122,public_services,-0.047077554650656564,school,started
+122,housing,0.18868589307930356,house,started
+123,infrastructure,-0.006495438677380383,wait,wait
+123,economy,-0.024819077735094622,shop,started
+123,public_services,-0.026568400788090626,park,started
+123,housing,0.1828617041797624,house,started
+123,healthcare,-0.06280496248690422,hospital,started
+124,economy,0.004308665108760468,wait,wait
+124,public_services,0.009364393136692174,wait,wait
+124,housing,0.18815325207649455,house,started
+124,healthcare,-0.0007995781121846283,wait,wait
+124,infrastructure,-0.020906271733029235,road,started
+125,public_services,-0.057825557445794776,school,started
+125,housing,0.18094291004964977,house,started
+125,healthcare,-0.016094913967278423,wait,wait
+125,infrastructure,-0.0037580245297894168,wait,wait
+125,economy,-0.04792482706809889,shop,started
+126,housing,0.18475985893635458,house,started
+126,healthcare,0.018750513141962074,wait,wait
+126,infrastructure,-0.06312253981753947,power,started
+126,economy,-0.04411630243637468,shop,started
+126,public_services,-0.010461584469668186,wait,wait
+127,healthcare,-0.05342744652963094,hospital,started
+127,infrastructure,-0.05220802756938629,water,started
+127,economy,-0.014494886676961062,shop,started
+127,public_services,-0.0006476825204515049,park,started
+127,housing,0.1922392201370357,house,started
+128,infrastructure,-0.021639165541009975,road,started
+128,economy,-0.0010889232494880829,wait,wait
+128,public_services,-0.05458712999055133,school,started
+128,housing,0.1827847988737801,house,started
+128,healthcare,-0.005192473853492551,wait,wait
+129,economy,-0.05265065859400351,shop,started
+129,public_services,-0.019640165421818963,wait,wait
+129,housing,0.1762258127722841,house,started
+129,healthcare,-0.02035096855449725,wait,wait
+129,infrastructure,-0.03648630843983709,road,started
+130,public_services,0.014061681095606276,wait,wait
+130,housing,0.1919702311076719,house,started
+130,healthcare,0.024524285161726,wait,wait
+130,infrastructure,0.007970231107671921,wait,wait
+130,economy,-0.03690894074021667,shop,started
+131,housing,0.18342760028583027,house,started
+131,healthcare,-0.06223906638083636,hospital,started
+131,infrastructure,-0.003227266970806863,wait,wait
+131,economy,-0.0004696539784593057,wait,wait
+131,public_services,-0.05499989869357341,school,started
+132,healthcare,-0.0015013634946550386,wait,wait
+132,infrastructure,-0.06200439097486007,power,started
+132,economy,-0.020148167542481527,shop,started
+132,public_services,-0.024184574566869718,park,started
+132,housing,0.18556881194394134,house,started
+133,infrastructure,-0.06059490949293413,water,started
+133,economy,-0.052847784791621194,factory,started
+133,public_services,0.0036431482873861224,wait,wait
+133,housing,0.1835538319258301,house,started
+133,healthcare,-0.012593383939921331,wait,wait
+134,economy,-0.049086503996861465,factory,started
+134,public_services,-0.04922471565859109,school,started
+134,housing,0.18731807544585663,house,started
+134,healthcare,0.01853546675020454,wait,wait
+134,infrastructure,-0.017611147442699093,road,started
+135,public_services,-0.03240112332632471,wait,wait
+135,housing,0.16999953095783302,house,started
+135,healthcare,-0.07566713570883361,hospital,started
+135,infrastructure,-0.04086110122607498,road,started
+135,economy,-0.13063767045453778,factory,started
+136,housing,0.1835242945149769,house,started
+136,healthcare,-0.002700281756209466,wait,wait
+136,infrastructure,-0.0004757054850230702,wait,wait
+136,economy,-0.08307575088348404,shop,started
+136,public_services,-0.01740747469928275,park,started
+137,healthcare,-0.02395037256588315,wait,wait
+137,infrastructure,-0.07494945864099115,power,started
+137,economy,-0.06391798382421039,wait,wait
+137,public_services,-0.07419190298333166,school,started
+137,housing,0.17179563939822448,house,started
+138,infrastructure,-0.059834415218494835,water,started
+138,economy,0.0002250979772690842,wait,wait
+138,public_services,-0.010118958723396694,wait,wait
+138,housing,0.09412882007562279,house,no land
+138,healthcare,0.014099408310916892,wait,wait
+139,economy,-0.0003920115046240902,wait,wait
+139,public_services,0.005714371805046076,wait,wait
+139,housing,-0.009624698390003003,house,no land
+139,healthcare,-0.13049250554396885,hospital,no land
+139,infrastructure,-0.1332481431800497,road,no land
+140,public_services,-0.13625645121632884,school,no land
+140,housing,-0.012718275145376642,house,no land
+140,healthcare,-0.13363374972515693,hospital,no land
+140,infrastructure,-0.13636379320362713,road,no land
+140,economy,-0.003537304701420907,wait,wait
+141,housing,-0.003309797417252819,house,no land
+141,healthcare,-0.13099378140879553,hospital,no land
+141,infrastructure,-0.13384811954970016,road,no land
+141,economy,-0.0009009769014814762,wait,wait
+141,public_services,-0.13373589044753295,school,no land
+142,healthcare,-0.13815690435978562,hospital,no land
+142,infrastructure,-0.13618428224207585,road,no land
+142,economy,-0.0034163503183952896,wait,wait
+142,public_services,-0.14023817816255685,school,no land
+142,housing,-0.012494346420367106,house,no land
+143,infrastructure,-0.13692722675735852,road,no land
+143,economy,-0.0040403548236010115,wait,wait
+143,public_services,-0.14126674251969598,school,no land
+143,housing,-0.006342682554725351,house,no land
+143,healthcare,-0.14086901351870562,hospital,no land
+144,economy,-0.13378332160341838,shop,no land
+144,public_services,-0.14056747877298129,school,no land
+144,housing,-0.012761759391599223,house,no land
+144,healthcare,-0.14019421235784812,hospital,no land
+144,infrastructure,-0.13649486780423414,road,no land
+145,public_services,-0.14046821815703453,school,no land
+145,housing,-0.012678881310362239,house,no land
+145,healthcare,-0.14009833823155465,hospital,no land
+145,infrastructure,-0.13643255627973755,road,no land
+145,economy,-0.13374779206228424,shop,no land
+146,housing,-0.006074926024650054,house,no land
+146,healthcare,-0.14055933705404397,hospital,no land
+146,infrastructure,-0.1367258095412402,road,no land
+146,economy,-0.13392464391541578,shop,no land
+146,public_services,-0.14094614262224128,school,no land
+147,healthcare,-0.14045510382322893,hospital,no land
+147,infrastructure,-0.1366579402758487,road,no land
+147,economy,-0.13388523521655513,shop,no land
+147,public_services,-0.14083824024225225,school,no land
+147,housing,-0.005984773577438929,house,no land
+148,infrastructure,-0.1362433954840071,road,no land
+148,economy,-0.1336386875375551,shop,no land
+148,public_services,-0.14016726551891504,school,no land
+148,housing,-0.012427495080139683,house,no land
+148,healthcare,-0.13980763163475113,hospital,no land
+149,economy,-0.13380989914610128,shop,no land
+149,public_services,-0.14063239513791623,school,no land
+149,housing,-0.005812777043858797,house,no land
+149,healthcare,-0.1402562556724582,hospital,no land
+149,infrastructure,-0.13652843707821116,road,no land
+150,public_services,-0.1405287452910399,school,no land
+150,housing,-0.005726149719772866,house,no land
+150,healthcare,-0.14015612460935528,hospital,no land
+150,infrastructure,-0.1364631797488801,road,no land
+150,economy,-0.1337716843623362,shop,no land
+151,housing,-0.005640682823947932,house,no land
+151,healthcare,-0.1400573425834632,hospital,no land
+151,infrastructure,-0.13639878436956931,road,no land
+151,economy,-0.13373388082514723,shop,no land
+151,public_services,-0.14042649362880785,school,no land
+152,healthcare,-0.13943603882906913,hospital,no land
+152,infrastructure,-0.13600132250073402,road,no land
+152,economy,-0.13349752541130402,shop,no land
+152,public_services,-0.13978260407388385,school,no land
+152,housing,-0.0121060546868942,house,no land
+153,infrastructure,-0.13627588239509464,road,no land
+153,economy,-0.13366163769511788,shop,no land
+153,public_services,-0.14023137308502584,school,no land
+153,housing,-0.0054775826403954675,house,no land
+153,healthcare,-0.13986884107761008,hospital,no land
+154,economy,-0.13343013463340764,shop,no land
+154,public_services,-0.13960028506659167,school,no land
+154,housing,-0.011953662769613682,house,no land
+154,healthcare,-0.13925990615267597,hospital,no land
+154,infrastructure,-0.135886500910981,road,no land
+155,public_services,-0.1400412875237308,school,no land
+155,housing,-0.005318663887413644,house,no land
+155,healthcare,-0.13968519811361457,hospital,no land
+155,infrastructure,-0.13615609030614437,road,no land
+155,economy,-0.1335909091774194,shop,no land
+156,housing,-0.005238605500467411,house,no land
+156,healthcare,-0.13959269883050254,hospital,no land
+156,infrastructure,-0.1360957199393438,road,no land
+156,economy,-0.1335550866198437,shop,no land
+156,public_services,-0.13994554641081894,school,no land
+157,healthcare,-0.14026718328889828,hospital,no land
+157,infrastructure,-0.14041861143185516,road,no land
+157,economy,-0.13459606003536426,shop,no land
+157,public_services,-0.14094202095628303,school,no land
+157,housing,-0.012995680675482596,house,no land
+158,infrastructure,-0.14419279962407405,road,no land
+158,economy,-0.13826941673348508,shop,no land
+158,public_services,-0.14333493041947756,school,no land
+158,housing,-0.007899217384900376,house,no land
+158,healthcare,-0.14222956628935096,hospital,no land
+159,economy,-0.1411466987434466,shop,no land
+159,public_services,-0.1443148206779364,school,no land
+159,housing,-0.008669647990107138,house,no land
+159,healthcare,-0.14298804576964758,hospital,no land
+159,infrastructure,-0.1449336424928532,road,no land
+160,public_services,-0.1434424796207285,school,no land
+160,housing,-0.014958353352117842,house,no land
+160,healthcare,-0.14219648293500037,hospital,no land
+160,infrastructure,-0.14402362562041926,road,no land
+160,economy,-0.14046581840573238,shop,no land

@@ -1,0 +1,18 @@
+{
+  "config": {
+    "years": 40,
+    "size": 20,
+    "budget": 2400,
+    "population": 68,
+    "start_year": 2025
+  },
+  "evaluation_seeds": [
+    3001117,
+    3002339,
+    3003751
+  ],
+  "checkpoints": {
+    "11": "experiments\\ml-commitment\\commitment\\seed-11\\episode-00120\\checkpoints\\policies.pt",
+    "23": "experiments\\ml-commitment\\commitment\\seed-23\\episode-00120\\checkpoints\\policies.pt"
+  }
+}

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Keep original bytes and fixed-width report formatting.
+experiments/** -text whitespace=cr-at-eol,-blank-at-eol,-blank-at-eof
+*.pt binary
+*.mp4 binary
+*.png binary

@@ -1,0 +1,38 @@
+# City financial report
+
+**160 quarters** from 2025 through 2064.
+
+Amounts are in city credits. Construction is expensed when a contract starts. Operating income is revenue minus current maintenance. Net income also subtracts construction. Maintenance unpaid at settlement becomes arrears. The simulation has no loans or interest. Outstanding liabilities therefore equal arrears. Obligations paid combines current and previous maintenance because the simulator does not designate a payment order. Starting buildings have no acquisition charge during this run.
+
+| Account | Credits |
+|---|---:|
+| Opening treasury | 2400.00 |
+| Tax revenue | 170393.85 |
+| Industrial income | 5772.00 |
+| Total revenue | 176165.85 |
+| Building maintenance | 86322.00 |
+| Construction | 70480.00 |
+| Operating income | 89843.85 |
+| Net income after construction | 19363.85 |
+| Maintenance obligations paid | 86322.00 |
+| Closing treasury | 21763.85 |
+| Closing arrears | 0.00 |
+| Peak closing arrears | 0.00 |
+
+## Agent construction
+
+| Agent | Started projects | Credits |
+|---|---:|---:|
+| Housing | 51 | 9180.00 |
+| Healthcare | 29 | 12760.00 |
+| Infrastructure | 79 | 17265.00 |
+| Economy | 61 | 17250.00 |
+| Public Services | 84 | 14025.00 |
+
+## Settlement and sustainability
+
+Taxes came from the employed-worker and population levies. Industrial income is the mineral-parcel factory bonus. Factory jobs also contribute to the worker tax.
+
+The city had 57 quarters of negative net income after construction and 0 quarters where revenue fell short of current maintenance. The treasury changed by 19363.85 credits.
+
+All 160 settlements and agent construction totals reconciled to the cent. Closing treasury equals opening treasury plus net income plus the change in arrears.
